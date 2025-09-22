@@ -1,0 +1,423 @@
+# Polling System - .gitignore
+
+# ========================================
+# BACKEND (GO) IGNORES
+# ========================================
+
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build artifacts
+backend/server
+backend/server.exe
+backend/cmd/server/server
+backend/cmd/server/server.exe
+*.test
+*.out
+coverage.out
+coverage.html
+
+# Go dependencies
+vendor/
+
+# Go coverage files
+*.cover
+*.coverprofile
+
+# Go workspace file
+go.work
+go.work.sum
+
+# ========================================
+# FRONTEND (NODE.JS) IGNORES
+# ========================================
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Build outputs
+frontend/build/
+frontend/dist/
+frontend/node_modules/
+.next/
+out/
+.nuxt/
+.vscode-test
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+.nyc_output
+
+# Grunt intermediate storage
+.grunt
+
+# Bower dependency directory
+bower_components
+
+# node-waf configuration
+.lock-wscript
+
+# Compiled binary addons
+build/Release
+
+# Dependency directories
+jspm_packages/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache
+.cache
+.parcel-cache
+
+# next.js build output
+.next
+
+# nuxt.js build output
+.nuxt
+
+# vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# ========================================
+# ENVIRONMENT AND CONFIGURATION
+# ========================================
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Backend environment
+backend/.env
+backend/.env.local
+backend/.env.production
+
+# Frontend environment
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# ========================================
+# IDE AND EDITOR FILES
+# ========================================
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Sublime Text
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Atom
+.atom/
+
+# Eclipse
+.project
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+
+# NetBeans
+/nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# ========================================
+# OPERATING SYSTEM FILES
+# ========================================
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# ========================================
+# LOGS AND TEMPORARY FILES
+# ========================================
+
+# Application logs
+*.log
+logs/
+log/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Cache directories
+.cache/
+.parcel-cache/
+.vite/
+
+# ========================================
+# DATABASE FILES
+# ========================================
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# PostgreSQL
+postgres_data/
+pgdata/
+
+# ========================================
+# TESTING
+# ========================================
+
+# Test coverage reports
+coverage/
+*.cover
+*.coverprofile
+.nyc_output
+.coverage
+htmlcov/
+
+# Test results
+test-results/
+playwright-report/
+test-output/
+
+# Cypress
+cypress/videos/
+cypress/screenshots/
+
+# Jest
+coverage/
+
+# ========================================
+# BUILD ARTIFACTS
+# ========================================
+
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+server
+server.exe
+
+# Node.js build artifacts
+build/
+dist/
+.next/
+out/
+
+# Docker
+.dockerignore
+
+# ========================================
+# SECURITY AND SENSITIVE FILES
+# ========================================
+
+# SSL certificates
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# API keys and secrets
+secrets/
+config/secrets.yml
+
+# ========================================
+# MISCELLANEOUS
+# ========================================
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Archive files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Package files
+*.deb
+*.rpm
+*.snap
+*.appimage
+
+# Documentation builds
+docs/_build/
+docs/build/
+
+# ========================================
+# PROJECT SPECIFIC
+# ========================================
+
+# Polling System specific
+# Add any project-specific files to ignore here
+
+# Local development database
+local.db
+dev.db
+
+# Test databases
+test.db
+testing.db
+
+# Upload directories
+uploads/
+public/uploads/
+
+# Session files
+sessions/
+
+# Cache files
+cache/
+*.cache
+
+# ========================================
+# ALLOWED FILES
+# ========================================
+
+# Keep these files even if they match patterns above
+!.gitignore
+!README.md
+!LICENSE
+!CONTRIBUTING.md
+!CHANGELOG.md
+
+# ========================================
+# NOTES
+# ========================================
+
+# This .gitignore file is comprehensive and covers:
+# - Go backend development
+# - Node.js/React frontend development
+# - IDE and editor files
+# - OS-specific files
+# - Build artifacts and dependencies
+# - Testing and coverage files
+# - Security-sensitive files
+# - Project-specific configurations
+#
+# Customize this file based on your specific needs.
+# Lines starting with # are comments and are ignored by Git.
