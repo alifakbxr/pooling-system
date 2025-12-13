@@ -25,7 +25,24 @@ A modern, real-time polling system with Go backend and React frontend.
 - PostgreSQL 13+
 - Redis 6+
 
-## 🚀 Quick Start
+
+## 🐳 Docker Quick Start (Recommended)
+
+The easiest way to run the application is using Docker Compose.
+
+1. Ensure you have Docker and Docker Compose installed.
+2. Run the application:
+
+```bash
+docker-compose up --build
+```
+This will start:
+- Frontend at http://localhost:3000
+- Backend at http://localhost:8080
+- PostgreSQL database
+- Redis cache
+
+## 🔧 Manual Setup
 
 ### Backend Setup
 ```bash
@@ -33,15 +50,14 @@ cd backend
 go mod download
 cp .env.example .env
 # Edit .env with your configuration
-go run cmd/server/main.go
+go run main.go
 ```
 
 ### Frontend Setup
 ```bash
 cd frontend
 npm install
-cp .env.example .env
-# Edit .env with your configuration
+# npm run build # for production build
 npm start
 ```
 

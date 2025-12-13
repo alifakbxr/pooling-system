@@ -325,7 +325,7 @@ dist/
 out/
 
 # Docker
-.dockerignore
+
 
 # ========================================
 # SECURITY AND SENSITIVE FILES
